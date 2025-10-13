@@ -6,6 +6,7 @@
   "scripts": {
     "test": "echo \"Error: no test specified\"",
     "predeploy": "npm run build",
+    "build": "react-scripts build",
     "deploy": "gh-pages -d build"
   },
   "repository": {
@@ -21,5 +22,9 @@
   "homepage": "https://theLegasea.github.io/comp3104",
   "devDependencies": {
     "gh-pages": "^6.3.0"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
   }
 }
